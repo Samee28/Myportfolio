@@ -11,9 +11,9 @@ const subtitleWords = [
 ];
 
 const heroStats = [
-  { label: 'Education', value: 'MCA, NIT Warangal' },
-  { label: 'Focus', value: 'Frontend, Backend, AI Workflows' },
-  { label: 'Strength', value: 'Clean execution and fast learning' },
+  'MCA, NIT Warangal',
+  'Frontend, Backend, AI Workflows',
+  'Clean execution and fast learning',
 ];
 
 const heroSignals = [
@@ -21,13 +21,6 @@ const heroSignals = [
   'Prisma + SQL',
   'APIs + Automation',
   'AI-driven products',
-];
-
-const workflowSteps = [
-  'Understand the problem',
-  'Design the system',
-  'Build with clarity',
-  'Refine the experience',
 ];
 
 function useTextTargets(text) {
@@ -231,27 +224,27 @@ export default function Hero() {
       className="relative overflow-hidden px-6 pb-16 pt-24 md:px-10 lg:px-16 lg:pt-28"
     >
       <div className="absolute inset-0 bg-radial-tech opacity-90" />
-      <div className="mx-auto grid max-w-7xl items-start gap-10 lg:min-h-[calc(100vh-8rem)] lg:grid-cols-[1fr_1.02fr] lg:gap-12">
+      <div className="mx-auto grid max-w-7xl items-start gap-8 lg:min-h-[calc(100vh-8rem)] lg:grid-cols-[minmax(0,0.96fr)_minmax(0,1.04fr)] lg:gap-8">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, ease: 'easeOut', delay: 0.2 }}
-          className="relative z-10 pt-4 lg:pt-10"
+          className="relative z-10 pt-4 lg:pt-8"
         >
           <p className="mb-4 font-orbitron text-xs uppercase tracking-[0.45em] text-neonGreen">
             Software engineer with a strong eye for product and execution.
           </p>
-          <h1 className="max-w-2xl font-orbitron text-[2.8rem] leading-[0.98] text-white sm:text-5xl lg:text-[4.4rem]">
+          <h1 className="max-w-3xl font-orbitron text-[2.8rem] leading-[0.98] text-white sm:text-5xl lg:text-[4.25rem]">
             Building software that feels polished, reliable, and ready for real users.
           </h1>
-          <p className="mt-6 max-w-xl text-base leading-7 text-white/70 md:text-lg">
+          <p className="mt-6 max-w-2xl text-base leading-7 text-white/70 md:text-lg">
             Sameeksha Rai is an MCA graduate from NIT Warangal focused on modern web development, thoughtful user experience, and dependable engineering across the stack.
           </p>
           <div className="mt-8 h-8 font-orbitron text-sm uppercase tracking-[0.28em] text-cyanGlow md:text-base">
             {typedText}
             <span className="ml-1 inline-block h-4 w-[2px] animate-pulse bg-cyanGlow align-middle" />
           </div>
-          <div className="mt-8 flex max-w-2xl flex-wrap gap-3">
+          <div className="mt-8 flex max-w-3xl flex-wrap gap-3">
             {heroSignals.map((item) => (
               <div
                 key={item}
@@ -261,32 +254,15 @@ export default function Hero() {
               </div>
             ))}
           </div>
-          <div className="mt-10 grid max-w-2xl gap-4 md:grid-cols-3">
+          <div className="mt-10 flex max-w-3xl flex-wrap gap-3">
             {heroStats.map((item) => (
               <div
-                key={item.label}
-                className="rounded-[1.6rem] border border-white/10 bg-slate-950/55 p-5 backdrop-blur-xl"
+                key={item}
+                className="rounded-full border border-white/10 bg-slate-950/55 px-4 py-2 text-sm text-white/72 backdrop-blur-xl"
               >
-                <p className="font-orbitron text-[10px] uppercase tracking-[0.34em] text-cyanGlow">{item.label}</p>
-                <p className="mt-3 text-sm leading-6 text-white/72">{item.value}</p>
+                {item}
               </div>
             ))}
-          </div>
-          <div className="mt-8 max-w-2xl rounded-[1.8rem] border border-white/10 bg-slate-950/50 p-5 backdrop-blur-xl">
-            <p className="font-orbitron text-[10px] uppercase tracking-[0.34em] text-cyanGlow">How I Work</p>
-            <div className="mt-4 grid gap-3 md:grid-cols-2">
-              {workflowSteps.map((step, index) => (
-                <div
-                  key={step}
-                  className="flex items-center gap-3 rounded-2xl border border-white/8 bg-white/5 px-4 py-3 text-sm text-white/74"
-                >
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full border border-cyanGlow/30 font-orbitron text-[11px] text-cyanGlow">
-                    0{index + 1}
-                  </span>
-                  <span>{step}</span>
-                </div>
-              ))}
-            </div>
           </div>
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <a
@@ -309,7 +285,7 @@ export default function Hero() {
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1.1, ease: 'easeOut' }}
-          className="relative mt-2 h-[28rem] self-start overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 shadow-glow backdrop-blur-lg md:h-[34rem] lg:mt-0 lg:h-[38rem]"
+          className="relative mt-2 h-[30rem] self-start overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 shadow-glow backdrop-blur-lg md:h-[36rem] lg:mt-0 lg:h-[40rem]"
         >
           <div className="absolute inset-0 rounded-[2rem] bg-[radial-gradient(circle_at_center,rgba(77,246,255,0.12),transparent_65%)]" />
           <div className="pointer-events-none absolute inset-x-5 top-5 z-10 flex items-center justify-between rounded-[1.3rem] border border-white/10 bg-slate-950/65 px-4 py-3 backdrop-blur-xl">
@@ -328,7 +304,7 @@ export default function Hero() {
               {[
                 ['Frontend', 'Responsive interfaces with React and Next.js'],
                 ['Backend', 'Structured data flow, APIs, and database work'],
-                ['Execution', 'Practical thinking, clean implementation, and polish'],
+                ['Approach', 'Understand, build, refine, and deliver with polish'],
               ].map(([title, text]) => (
                 <div key={title} className="rounded-2xl border border-white/8 bg-white/5 px-4 py-3">
                   <p className="font-orbitron text-[10px] uppercase tracking-[0.3em] text-neonGreen">{title}</p>
